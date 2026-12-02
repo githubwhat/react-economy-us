@@ -1,5 +1,10 @@
 [
   {
+    "at": "2026-12-02T16:53:32.584Z",
+    "ok": false,
+    "error": "Timeout (control socket)"
+  },
+  {
     "at": "2026-12-02T15:08:04.905Z",
     "ok": true,
     "uploaded": 76,
