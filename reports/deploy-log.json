@@ -1,5 +1,13 @@
 [
   {
+    "at": "2026-12-03T19:32:52.166Z",
+    "ok": true,
+    "uploaded": 61,
+    "removed": 0,
+    "bytes": 2433549,
+    "ms": 120451
+  },
+  {
     "at": "2026-12-02T16:53:32.584Z",
     "ok": false,
     "error": "Timeout (control socket)"
