@@ -1,10 +1,15 @@
 {
-  "checkedAt": "2026-12-03T21:02:05.715Z",
+  "checkedAt": "2026-12-04T10:42:03.316Z",
   "results": {
     "treasury": {
-      "ok": false,
-      "error": "HTTP 404 https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "ms": 6749
+      "ok": true,
+      "sample": {
+        "label": "10년 금리",
+        "date": "2026-12-03",
+        "value": 5.08
+      },
+      "ms": 413,
+      "registration": false
     },
     "nyfed": {
       "ok": true,
@@ -13,7 +18,7 @@
         "date": "2026-12-02",
         "value": 3.99
       },
-      "ms": 291,
+      "ms": 73,
       "registration": false
     },
     "bls": {
@@ -23,7 +28,7 @@
         "date": "2026-10-01",
         "value": 4.1
       },
-      "ms": 308,
+      "ms": 226,
       "registration": false
     },
     "dol": {
@@ -33,7 +38,7 @@
         "date": "2026-11-07",
         "value": 202000
       },
-      "ms": 314,
+      "ms": 317,
       "registration": false
     },
     "fed": {
@@ -43,7 +48,7 @@
         "date": "2026-10-01",
         "value": 1.7
       },
-      "ms": 265,
+      "ms": 372,
       "registration": false
     },
     "census": {
@@ -53,17 +58,17 @@
         "date": "2026-09-01",
         "value": -105047
       },
-      "ms": 236,
+      "ms": 240,
       "registration": false
     },
     "fiscal": {
       "ok": true,
       "sample": {
         "label": "총부채",
-        "date": "2026-12-01",
-        "value": 40849591170710.37
+        "date": "2026-12-02",
+        "value": 40850688793544.69
       },
-      "ms": 408,
+      "ms": 223,
       "registration": false
     },
     "eia": {
@@ -73,7 +78,7 @@
         "date": "2026-12-01",
         "value": 3.14
       },
-      "ms": 294,
+      "ms": 237,
       "registration": false
     },
     "nber": {
@@ -83,7 +88,7 @@
         "date": "2026-12-01",
         "value": 0
       },
-      "ms": 500,
+      "ms": 425,
       "registration": false
     }
   }
