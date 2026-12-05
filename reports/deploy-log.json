@@ -1,5 +1,13 @@
 [
   {
+    "at": "2026-12-05T00:58:03.805Z",
+    "ok": true,
+    "uploaded": 76,
+    "removed": 0,
+    "bytes": 4770618,
+    "ms": 172053
+  },
+  {
     "at": "2026-12-04T10:45:38.425Z",
     "ok": true,
     "uploaded": 76,
@@ -463,11 +471,6 @@
   },
   {
     "at": "2026-10-21T10:28:53.774Z",
-    "ok": false,
-    "error": "assets/index-BRyUaQet.js: 553 Can't open that file: Is a directory"
-  },
-  {
-    "at": "2026-10-21T10:24:31.688Z",
     "ok": false,
     "error": "assets/index-BRyUaQet.js: 553 Can't open that file: Is a directory"
   }

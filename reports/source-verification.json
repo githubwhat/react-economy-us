@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T10:42:03.316Z",
+  "checkedAt": "2026-12-05T00:54:42.356Z",
   "results": {
     "treasury": {
       "ok": true,
@@ -8,27 +8,27 @@
         "date": "2026-12-03",
         "value": 5.08
       },
-      "ms": 413,
+      "ms": 263,
       "registration": false
     },
     "nyfed": {
       "ok": true,
       "sample": {
         "label": "SOFR",
-        "date": "2026-12-02",
-        "value": 3.99
+        "date": "2026-12-03",
+        "value": 3.93
       },
-      "ms": 73,
+      "ms": 245,
       "registration": false
     },
     "bls": {
       "ok": true,
       "sample": {
         "label": "실업률",
-        "date": "2026-10-01",
-        "value": 4.1
+        "date": "2026-11-01",
+        "value": 4
       },
-      "ms": 226,
+      "ms": 242,
       "registration": false
     },
     "dol": {
@@ -38,7 +38,7 @@
         "date": "2026-11-07",
         "value": 202000
       },
-      "ms": 317,
+      "ms": 313,
       "registration": false
     },
     "fed": {
@@ -48,7 +48,7 @@
         "date": "2026-10-01",
         "value": 1.7
       },
-      "ms": 372,
+      "ms": 283,
       "registration": false
     },
     "census": {
@@ -58,17 +58,17 @@
         "date": "2026-09-01",
         "value": -105047
       },
-      "ms": 240,
+      "ms": 209,
       "registration": false
     },
     "fiscal": {
       "ok": true,
       "sample": {
         "label": "총부채",
-        "date": "2026-12-02",
-        "value": 40850688793544.69
+        "date": "2026-12-03",
+        "value": 40809295870885.48
       },
-      "ms": 223,
+      "ms": 232,
       "registration": false
     },
     "eia": {
@@ -78,7 +78,7 @@
         "date": "2026-12-01",
         "value": 3.14
       },
-      "ms": 237,
+      "ms": 296,
       "registration": false
     },
     "nber": {
@@ -88,7 +88,7 @@
         "date": "2026-12-01",
         "value": 0
       },
-      "ms": 425,
+      "ms": 388,
       "registration": false
     }
   }
