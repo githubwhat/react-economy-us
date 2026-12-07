@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T00:10:32.225Z",
+  "checkedAt": "2026-12-07T02:39:41.878Z",
   "results": {
     "treasury": {
       "ok": true,
@@ -8,7 +8,7 @@
         "date": "2026-12-03",
         "value": 5.08
       },
-      "ms": 324,
+      "ms": 210,
       "registration": false
     },
     "nyfed": {
@@ -18,7 +18,7 @@
         "date": "2026-12-03",
         "value": 3.93
       },
-      "ms": 523,
+      "ms": 81,
       "registration": false
     },
     "bls": {
@@ -28,13 +28,13 @@
         "date": "2026-11-01",
         "value": 4
       },
-      "ms": 260,
+      "ms": 164,
       "registration": false
     },
     "dol": {
       "ok": false,
       "error": "Cannot read properties of undefined (reading '0')",
-      "ms": 262
+      "ms": 52
     },
     "fed": {
       "ok": true,
@@ -43,7 +43,7 @@
         "date": "2026-10-01",
         "value": 1.7
       },
-      "ms": 241,
+      "ms": 153,
       "registration": false
     },
     "census": {
@@ -53,7 +53,7 @@
         "date": "2026-09-01",
         "value": -105047
       },
-      "ms": 157,
+      "ms": 41,
       "registration": false
     },
     "fiscal": {
@@ -63,7 +63,7 @@
         "date": "2026-12-03",
         "value": 40809295870885.48
       },
-      "ms": 386,
+      "ms": 327,
       "registration": false
     },
     "eia": {
@@ -73,7 +73,7 @@
         "date": "2026-12-01",
         "value": 3.14
       },
-      "ms": 261,
+      "ms": 86,
       "registration": false
     },
     "nber": {
@@ -83,7 +83,7 @@
         "date": "2026-12-01",
         "value": 0
       },
-      "ms": 1011,
+      "ms": 309,
       "registration": false
     }
   }
