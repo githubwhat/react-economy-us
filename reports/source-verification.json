@@ -1,24 +1,24 @@
 {
-  "checkedAt": "2026-12-07T02:39:41.878Z",
+  "checkedAt": "2026-12-08T06:05:26.710Z",
   "results": {
     "treasury": {
       "ok": true,
       "sample": {
         "label": "10년 금리",
-        "date": "2026-12-03",
-        "value": 5.08
+        "date": "2026-12-07",
+        "value": 5.01
       },
-      "ms": 210,
+      "ms": 299,
       "registration": false
     },
     "nyfed": {
       "ok": true,
       "sample": {
         "label": "SOFR",
-        "date": "2026-12-03",
-        "value": 3.93
+        "date": "2026-12-04",
+        "value": 3.91
       },
-      "ms": 81,
+      "ms": 142,
       "registration": false
     },
     "bls": {
@@ -28,13 +28,18 @@
         "date": "2026-11-01",
         "value": 4
       },
-      "ms": 164,
+      "ms": 247,
       "registration": false
     },
     "dol": {
-      "ok": false,
-      "error": "Cannot read properties of undefined (reading '0')",
-      "ms": 52
+      "ok": true,
+      "sample": {
+        "label": "신규 실업수당 청구",
+        "date": "2026-11-07",
+        "value": 202000
+      },
+      "ms": 182,
+      "registration": false
     },
     "fed": {
       "ok": true,
@@ -43,7 +48,7 @@
         "date": "2026-10-01",
         "value": 1.7
       },
-      "ms": 153,
+      "ms": 209,
       "registration": false
     },
     "census": {
@@ -53,17 +58,17 @@
         "date": "2026-09-01",
         "value": -105047
       },
-      "ms": 41,
+      "ms": 86,
       "registration": false
     },
     "fiscal": {
       "ok": true,
       "sample": {
         "label": "총부채",
-        "date": "2026-12-03",
-        "value": 40809295870885.48
+        "date": "2026-12-04",
+        "value": 40807695225550.5
       },
-      "ms": 327,
+      "ms": 379,
       "registration": false
     },
     "eia": {
@@ -73,18 +78,13 @@
         "date": "2026-12-01",
         "value": 3.14
       },
-      "ms": 86,
+      "ms": 302,
       "registration": false
     },
     "nber": {
-      "ok": true,
-      "sample": {
-        "label": "경기침체 0/1",
-        "date": "2026-12-01",
-        "value": 0
-      },
-      "ms": 309,
-      "registration": false
+      "ok": false,
+      "error": "HTTP 503 https://data.nber.org/cycles/business_cycle_dates.json",
+      "ms": 6945
     }
   }
 }
