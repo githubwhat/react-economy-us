@@ -1,24 +1,24 @@
 {
-  "checkedAt": "2026-12-08T07:09:21.340Z",
+  "checkedAt": "2026-12-09T03:43:43.077Z",
   "results": {
     "treasury": {
       "ok": true,
       "sample": {
         "label": "10년 금리",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "value": 5.01
       },
-      "ms": 364,
+      "ms": 341,
       "registration": false
     },
     "nyfed": {
       "ok": true,
       "sample": {
         "label": "SOFR",
-        "date": "2026-12-04",
+        "date": "2026-12-07",
         "value": 3.91
       },
-      "ms": 125,
+      "ms": 412,
       "registration": false
     },
     "bls": {
@@ -28,7 +28,7 @@
         "date": "2026-11-01",
         "value": 4
       },
-      "ms": 395,
+      "ms": 358,
       "registration": false
     },
     "dol": {
@@ -38,7 +38,7 @@
         "date": "2026-11-07",
         "value": 202000
       },
-      "ms": 295,
+      "ms": 408,
       "registration": false
     },
     "fed": {
@@ -48,27 +48,27 @@
         "date": "2026-10-01",
         "value": 1.7
       },
-      "ms": 227,
+      "ms": 251,
       "registration": false
     },
     "census": {
       "ok": true,
       "sample": {
         "label": "무역수지",
-        "date": "2026-09-01",
-        "value": -105047
+        "date": "2026-10-01",
+        "value": -120267
       },
-      "ms": 144,
+      "ms": 152,
       "registration": false
     },
     "fiscal": {
       "ok": true,
       "sample": {
         "label": "총부채",
-        "date": "2026-12-04",
-        "value": 40807695225550.5
+        "date": "2026-12-07",
+        "value": 40826839250853.76
       },
-      "ms": 307,
+      "ms": 503,
       "registration": false
     },
     "eia": {
@@ -78,13 +78,13 @@
         "date": "2026-12-01",
         "value": 3.14
       },
-      "ms": 217,
+      "ms": 364,
       "registration": false
     },
     "nber": {
       "ok": false,
-      "error": "HTTP 503 https://data.nber.org/cycles/business_cycle_dates.json",
-      "ms": 7558
+      "error": "fetch failed",
+      "ms": 37126
     }
   }
 }
