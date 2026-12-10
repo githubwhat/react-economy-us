@@ -1,24 +1,24 @@
 {
-  "checkedAt": "2026-12-09T05:55:08.476Z",
+  "checkedAt": "2026-12-10T07:36:54.572Z",
   "results": {
     "treasury": {
       "ok": true,
       "sample": {
         "label": "10년 금리",
-        "date": "2026-12-08",
-        "value": 5.01
+        "date": "2026-12-09",
+        "value": 4.92
       },
-      "ms": 414,
+      "ms": 393,
       "registration": false
     },
     "nyfed": {
       "ok": true,
       "sample": {
         "label": "SOFR",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "value": 3.91
       },
-      "ms": 168,
+      "ms": 183,
       "registration": false
     },
     "bls": {
@@ -28,17 +28,17 @@
         "date": "2026-11-01",
         "value": 4
       },
-      "ms": 202,
+      "ms": 251,
       "registration": false
     },
     "dol": {
       "ok": true,
       "sample": {
         "label": "신규 실업수당 청구",
-        "date": "2026-11-07",
+        "date": "2026-11-14",
         "value": 202000
       },
-      "ms": 334,
+      "ms": 367,
       "registration": false
     },
     "fed": {
@@ -48,7 +48,7 @@
         "date": "2026-10-01",
         "value": 1.7
       },
-      "ms": 226,
+      "ms": 266,
       "registration": false
     },
     "census": {
@@ -58,33 +58,33 @@
         "date": "2026-10-01",
         "value": -120267
       },
-      "ms": 73,
+      "ms": 59,
       "registration": false
     },
     "fiscal": {
       "ok": true,
       "sample": {
         "label": "총부채",
-        "date": "2026-12-07",
-        "value": 40826839250853.76
+        "date": "2026-12-08",
+        "value": 40826500329547.18
       },
-      "ms": 269,
+      "ms": 193,
       "registration": false
     },
     "eia": {
       "ok": true,
       "sample": {
         "label": "헨리허브 가스",
-        "date": "2026-12-01",
-        "value": 3.14
+        "date": "2026-12-08",
+        "value": 3.09
       },
-      "ms": 360,
+      "ms": 217,
       "registration": false
     },
     "nber": {
       "ok": false,
       "error": "fetch failed",
-      "ms": 37126
+      "ms": 37270
     }
   }
 }
