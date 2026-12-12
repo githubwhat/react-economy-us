@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-12T09:30:07.487Z",
+  "checkedAt": "2026-12-12T11:14:13.062Z",
   "results": {
     "treasury": {
       "ok": true,
@@ -8,7 +8,7 @@
         "date": "2026-12-11",
         "value": 4.88
       },
-      "ms": 151,
+      "ms": 225,
       "registration": false
     },
     "nyfed": {
@@ -18,7 +18,7 @@
         "date": "2026-12-10",
         "value": 4.15
       },
-      "ms": 152,
+      "ms": 154,
       "registration": false
     },
     "bls": {
@@ -28,7 +28,7 @@
         "date": "2026-11-01",
         "value": 4
       },
-      "ms": 118,
+      "ms": 133,
       "registration": false
     },
     "dol": {
@@ -38,7 +38,7 @@
         "date": "2026-11-14",
         "value": 202000
       },
-      "ms": 52,
+      "ms": 152,
       "registration": false
     },
     "fed": {
@@ -48,7 +48,7 @@
         "date": "2026-10-01",
         "value": 1.7
       },
-      "ms": 137,
+      "ms": 188,
       "registration": false
     },
     "census": {
@@ -68,7 +68,7 @@
         "date": "2026-12-10",
         "value": 40806765587446.26
       },
-      "ms": 237,
+      "ms": 243,
       "registration": false
     },
     "eia": {
@@ -78,13 +78,13 @@
         "date": "2026-12-08",
         "value": 3.09
       },
-      "ms": 144,
+      "ms": 95,
       "registration": false
     },
     "nber": {
       "ok": false,
       "error": "fetch failed",
-      "ms": 36988
+      "ms": 37393
     }
   }
 }
