@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T07:32:37.580Z",
+  "checkedAt": "2026-12-13T09:10:04.306Z",
   "results": {
     "treasury": {
       "ok": true,
@@ -8,7 +8,7 @@
         "date": "2026-12-11",
         "value": 4.88
       },
-      "ms": 418,
+      "ms": 429,
       "registration": false
     },
     "nyfed": {
@@ -18,7 +18,7 @@
         "date": "2026-12-10",
         "value": 4.15
       },
-      "ms": 166,
+      "ms": 163,
       "registration": false
     },
     "bls": {
@@ -28,13 +28,18 @@
         "date": "2026-11-01",
         "value": 4
       },
-      "ms": 255,
+      "ms": 353,
       "registration": false
     },
     "dol": {
-      "ok": false,
-      "error": "Cannot read properties of undefined (reading '0')",
-      "ms": 245
+      "ok": true,
+      "sample": {
+        "label": "신규 실업수당 청구",
+        "date": "2026-11-14",
+        "value": 202000
+      },
+      "ms": 242,
+      "registration": false
     },
     "fed": {
       "ok": true,
@@ -43,7 +48,7 @@
         "date": "2026-10-01",
         "value": 1.7
       },
-      "ms": 237,
+      "ms": 261,
       "registration": false
     },
     "census": {
@@ -53,7 +58,7 @@
         "date": "2026-10-01",
         "value": -120267
       },
-      "ms": 132,
+      "ms": 155,
       "registration": false
     },
     "fiscal": {
@@ -63,7 +68,7 @@
         "date": "2026-12-10",
         "value": 40806765587446.26
       },
-      "ms": 471,
+      "ms": 304,
       "registration": false
     },
     "eia": {
@@ -73,13 +78,13 @@
         "date": "2026-12-08",
         "value": 3.09
       },
-      "ms": 203,
+      "ms": 183,
       "registration": false
     },
     "nber": {
       "ok": false,
       "error": "fetch failed",
-      "ms": 37286
+      "ms": 37075
     }
   }
 }
