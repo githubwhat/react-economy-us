@@ -1,24 +1,24 @@
 {
-  "checkedAt": "2026-12-16T09:32:04.260Z",
+  "checkedAt": "2026-12-17T00:01:01.776Z",
   "results": {
     "treasury": {
       "ok": true,
       "sample": {
         "label": "10년 금리",
-        "date": "2026-12-15",
-        "value": 4.84
+        "date": "2026-12-16",
+        "value": 4.9
       },
-      "ms": 315,
+      "ms": 424,
       "registration": false
     },
     "nyfed": {
       "ok": true,
       "sample": {
         "label": "SOFR",
-        "date": "2026-12-14",
-        "value": 4.14
+        "date": "2026-12-15",
+        "value": 4.2
       },
-      "ms": 243,
+      "ms": 282,
       "registration": false
     },
     "bls": {
@@ -28,7 +28,7 @@
         "date": "2026-11-01",
         "value": 4
       },
-      "ms": 372,
+      "ms": 232,
       "registration": false
     },
     "dol": {
@@ -38,7 +38,7 @@
         "date": "2026-11-14",
         "value": 202000
       },
-      "ms": 268,
+      "ms": 361,
       "registration": false
     },
     "fed": {
@@ -48,7 +48,7 @@
         "date": "2026-10-01",
         "value": 1.7
       },
-      "ms": 267,
+      "ms": 1247,
       "registration": false
     },
     "census": {
@@ -58,33 +58,33 @@
         "date": "2026-10-01",
         "value": -120267
       },
-      "ms": 346,
+      "ms": 179,
       "registration": false
     },
     "fiscal": {
       "ok": true,
       "sample": {
         "label": "총부채",
-        "date": "2026-12-14",
-        "value": 40813138718473.76
+        "date": "2026-12-15",
+        "value": 40888775757971.03
       },
-      "ms": 355,
+      "ms": 333,
       "registration": false
     },
     "eia": {
       "ok": true,
       "sample": {
         "label": "헨리허브 가스",
-        "date": "2026-12-08",
-        "value": 3.09
+        "date": "2026-12-15",
+        "value": 3.29
       },
-      "ms": 198,
+      "ms": 182,
       "registration": false
     },
     "nber": {
       "ok": false,
       "error": "fetch failed",
-      "ms": 37284
+      "ms": 37303
     }
   }
 }
