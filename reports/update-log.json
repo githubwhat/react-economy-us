@@ -1,5 +1,172 @@
 [
   {
+    "startedAt": "2026-12-17T22:00:45.737Z",
+    "sources": {
+      "nyfed": {
+        "ok": 5,
+        "failed": 0,
+        "changedObs": 5,
+        "full": false,
+        "ms": 1905,
+        "errors": []
+      },
+      "treasury": {
+        "ok": 7,
+        "failed": 0,
+        "changedObs": 7,
+        "full": false,
+        "ms": 820,
+        "errors": []
+      },
+      "treasury-real": {
+        "ok": 3,
+        "failed": 0,
+        "changedObs": 3,
+        "full": false,
+        "ms": 754,
+        "errors": []
+      },
+      "bls": {
+        "ok": 16,
+        "failed": 0,
+        "changedObs": 0,
+        "full": false,
+        "ms": 1834,
+        "errors": []
+      },
+      "dol": {
+        "ok": 2,
+        "failed": 0,
+        "changedObs": 2,
+        "full": false,
+        "ms": 568,
+        "errors": []
+      },
+      "fed": {
+        "ok": 14,
+        "failed": 0,
+        "changedObs": 3,
+        "full": false,
+        "ms": 5867,
+        "errors": []
+      },
+      "census": {
+        "ok": 6,
+        "failed": 0,
+        "changedObs": 4,
+        "full": false,
+        "ms": 4693,
+        "errors": []
+      },
+      "nber": {
+        "ok": 0,
+        "failed": 1,
+        "changedObs": 0,
+        "full": false,
+        "ms": 37493,
+        "errors": [
+          "fetch failed"
+        ]
+      },
+      "eia": {
+        "ok": 3,
+        "failed": 0,
+        "changedObs": 0,
+        "full": false,
+        "ms": 2947,
+        "errors": []
+      },
+      "fiscal": {
+        "ok": 2,
+        "failed": 0,
+        "changedObs": 0,
+        "full": false,
+        "ms": 1240,
+        "errors": []
+      },
+      "derived": {
+        "ok": 6,
+        "failed": 0
+      }
+    },
+    "indicators": {
+      "dff": true,
+      "dfedtaru": true,
+      "dfedtarl": true,
+      "sofr": true,
+      "rrpontsyd": true,
+      "dgs3mo": true,
+      "dgs6mo": true,
+      "dgs1": true,
+      "dgs2": true,
+      "dgs5": true,
+      "dgs10": true,
+      "dgs30": true,
+      "dfii5": true,
+      "dfii10": true,
+      "dfii30": true,
+      "cpiaucsl": true,
+      "cpilfesl": true,
+      "ppifis": true,
+      "ppiaco": true,
+      "eciallciv": true,
+      "payems": true,
+      "unrate": true,
+      "u6rate": true,
+      "civpart": true,
+      "emratio": true,
+      "jtsjol": true,
+      "jtshir": true,
+      "jtsqur": true,
+      "jtsldl": true,
+      "ces0500000003": true,
+      "awhaetp": true,
+      "icsa": true,
+      "ccsa": true,
+      "indpro": true,
+      "tcu": true,
+      "drtscilm": true,
+      "walcl": true,
+      "m2sl": true,
+      "bogmbase": true,
+      "wresbal": true,
+      "wtregen": true,
+      "busloans": true,
+      "totalsl": true,
+      "dtwexbgs": true,
+      "dexuseu": true,
+      "dexjpus": true,
+      "dexkous": true,
+      "rsafs": true,
+      "dgorder": true,
+      "houst": true,
+      "permit": true,
+      "hsn1f": true,
+      "bopgstb": true,
+      "usrec": false,
+      "dcoilwtico": true,
+      "dcoilbrenteu": true,
+      "dhhngsp": true,
+      "gfdebtn": true,
+      "fyfsd": true,
+      "t10y2y": true,
+      "t10y3m": true,
+      "t5yie": true,
+      "t10yie": true,
+      "t5yifr": true,
+      "rrsfs": true
+    },
+    "finishedAt": "2026-12-17T22:01:44.069Z",
+    "ms": 58332,
+    "implemented": 65,
+    "tally": {
+      "normal": 37,
+      "caution": 9,
+      "danger": 0,
+      "unknown": 19
+    }
+  },
+  {
     "startedAt": "2026-12-17T01:49:32.998Z",
     "sources": {
       "nyfed": {
@@ -9790,171 +9957,6 @@
     },
     "finishedAt": "2026-11-08T22:00:36.430Z",
     "ms": 27971,
-    "implemented": 65,
-    "tally": {
-      "normal": 37,
-      "caution": 7,
-      "danger": 0,
-      "unknown": 21
-    }
-  },
-  {
-    "startedAt": "2026-11-07T21:46:50.385Z",
-    "sources": {
-      "nyfed": {
-        "ok": 5,
-        "failed": 0,
-        "changedObs": 5,
-        "full": false,
-        "ms": 1646,
-        "errors": []
-      },
-      "treasury": {
-        "ok": 7,
-        "failed": 0,
-        "changedObs": 0,
-        "full": false,
-        "ms": 891,
-        "errors": []
-      },
-      "treasury-real": {
-        "ok": 3,
-        "failed": 0,
-        "changedObs": 0,
-        "full": false,
-        "ms": 972,
-        "errors": []
-      },
-      "bls": {
-        "ok": 16,
-        "failed": 0,
-        "changedObs": 0,
-        "full": false,
-        "ms": 1755,
-        "errors": []
-      },
-      "dol": {
-        "ok": 2,
-        "failed": 0,
-        "changedObs": 0,
-        "full": false,
-        "ms": 133,
-        "errors": []
-      },
-      "fed": {
-        "ok": 14,
-        "failed": 0,
-        "changedObs": 0,
-        "full": false,
-        "ms": 7968,
-        "errors": []
-      },
-      "census": {
-        "ok": 6,
-        "failed": 0,
-        "changedObs": 0,
-        "full": false,
-        "ms": 5254,
-        "errors": []
-      },
-      "nber": {
-        "ok": 1,
-        "failed": 0,
-        "changedObs": 0,
-        "full": false,
-        "ms": 271,
-        "errors": []
-      },
-      "eia": {
-        "ok": 3,
-        "failed": 0,
-        "changedObs": 0,
-        "full": false,
-        "ms": 2718,
-        "errors": []
-      },
-      "fiscal": {
-        "ok": 2,
-        "failed": 0,
-        "changedObs": 0,
-        "full": false,
-        "ms": 885,
-        "errors": []
-      },
-      "derived": {
-        "ok": 6,
-        "failed": 0
-      }
-    },
-    "indicators": {
-      "dff": true,
-      "dfedtaru": true,
-      "dfedtarl": true,
-      "sofr": true,
-      "rrpontsyd": true,
-      "dgs3mo": true,
-      "dgs6mo": true,
-      "dgs1": true,
-      "dgs2": true,
-      "dgs5": true,
-      "dgs10": true,
-      "dgs30": true,
-      "dfii5": true,
-      "dfii10": true,
-      "dfii30": true,
-      "cpiaucsl": true,
-      "cpilfesl": true,
-      "ppifis": true,
-      "ppiaco": true,
-      "eciallciv": true,
-      "payems": true,
-      "unrate": true,
-      "u6rate": true,
-      "civpart": true,
-      "emratio": true,
-      "jtsjol": true,
-      "jtshir": true,
-      "jtsqur": true,
-      "jtsldl": true,
-      "ces0500000003": true,
-      "awhaetp": true,
-      "icsa": true,
-      "ccsa": true,
-      "indpro": true,
-      "tcu": true,
-      "drtscilm": true,
-      "walcl": true,
-      "m2sl": true,
-      "bogmbase": true,
-      "wresbal": true,
-      "wtregen": true,
-      "busloans": true,
-      "totalsl": true,
-      "dtwexbgs": true,
-      "dexuseu": true,
-      "dexjpus": true,
-      "dexkous": true,
-      "rsafs": true,
-      "dgorder": true,
-      "houst": true,
-      "permit": true,
-      "hsn1f": true,
-      "bopgstb": true,
-      "usrec": true,
-      "dcoilwtico": true,
-      "dcoilbrenteu": true,
-      "dhhngsp": true,
-      "gfdebtn": true,
-      "fyfsd": true,
-      "t10y2y": true,
-      "t10y3m": true,
-      "t5yie": true,
-      "t10yie": true,
-      "t5yifr": true,
-      "rrsfs": true
-    },
-    "finishedAt": "2026-11-07T21:47:13.179Z",
-    "ms": 22794,
     "implemented": 65,
     "tally": {
       "normal": 37,
