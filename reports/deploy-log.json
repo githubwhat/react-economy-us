@@ -1,5 +1,13 @@
 [
   {
+    "at": "2026-12-18T21:58:15.776Z",
+    "ok": true,
+    "uploaded": 76,
+    "removed": 0,
+    "bytes": 4777391,
+    "ms": 144302
+  },
+  {
     "at": "2026-12-18T00:48:36.833Z",
     "ok": false,
     "error": "data/series/dcoilwtico.json: read ECONNRESET (data socket)"
@@ -464,13 +472,5 @@
     "removed": 0,
     "bytes": 4760899,
     "ms": 153613
-  },
-  {
-    "at": "2026-11-09T01:01:34.593Z",
-    "ok": true,
-    "uploaded": 76,
-    "removed": 0,
-    "bytes": 4760087,
-    "ms": 124251
   }
 ]

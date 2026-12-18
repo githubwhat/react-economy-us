@@ -1,24 +1,24 @@
 {
-  "checkedAt": "2026-12-18T00:45:51.708Z",
+  "checkedAt": "2026-12-18T21:55:27.330Z",
   "results": {
     "treasury": {
       "ok": true,
       "sample": {
         "label": "10년 금리",
-        "date": "2026-12-17",
-        "value": 4.99
+        "date": "2026-12-18",
+        "value": 4.98
       },
-      "ms": 210,
+      "ms": 178,
       "registration": false
     },
     "nyfed": {
       "ok": true,
       "sample": {
         "label": "SOFR",
-        "date": "2026-12-16",
-        "value": 4.18
+        "date": "2026-12-17",
+        "value": 4.17
       },
-      "ms": 303,
+      "ms": 100,
       "registration": false
     },
     "bls": {
@@ -28,7 +28,7 @@
         "date": "2026-11-01",
         "value": 4
       },
-      "ms": 336,
+      "ms": 94,
       "registration": false
     },
     "dol": {
@@ -38,7 +38,7 @@
         "date": "2026-11-21",
         "value": 191000
       },
-      "ms": 276,
+      "ms": 210,
       "registration": false
     },
     "fed": {
@@ -48,7 +48,7 @@
         "date": "2026-10-01",
         "value": 1.7
       },
-      "ms": 223,
+      "ms": 156,
       "registration": false
     },
     "census": {
@@ -58,17 +58,17 @@
         "date": "2026-10-01",
         "value": -120267
       },
-      "ms": 173,
+      "ms": 76,
       "registration": false
     },
     "fiscal": {
       "ok": true,
       "sample": {
         "label": "총부채",
-        "date": "2026-12-16",
-        "value": 40863725428295.45
+        "date": "2026-12-17",
+        "value": 40859375553777.73
       },
-      "ms": 494,
+      "ms": 309,
       "registration": false
     },
     "eia": {
@@ -78,13 +78,18 @@
         "date": "2026-12-15",
         "value": 3.29
       },
-      "ms": 339,
+      "ms": 91,
       "registration": false
     },
     "nber": {
-      "ok": false,
-      "error": "fetch failed",
-      "ms": 37252
+      "ok": true,
+      "sample": {
+        "label": "경기침체 0/1",
+        "date": "2026-12-01",
+        "value": 0
+      },
+      "ms": 231,
+      "registration": false
     }
   }
 }
