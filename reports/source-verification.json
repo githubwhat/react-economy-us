@@ -1,24 +1,24 @@
 {
-  "checkedAt": "2026-12-22T23:00:26.989Z",
+  "checkedAt": "2026-12-23T22:52:41.499Z",
   "results": {
     "treasury": {
       "ok": true,
       "sample": {
         "label": "10년 금리",
-        "date": "2026-12-22",
-        "value": 5.02
+        "date": "2026-12-23",
+        "value": 5.03
       },
-      "ms": 495,
+      "ms": 242,
       "registration": false
     },
     "nyfed": {
       "ok": true,
       "sample": {
         "label": "SOFR",
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "value": 4.17
       },
-      "ms": 148,
+      "ms": 360,
       "registration": false
     },
     "bls": {
@@ -28,7 +28,7 @@
         "date": "2026-11-01",
         "value": 4
       },
-      "ms": 326,
+      "ms": 199,
       "registration": false
     },
     "dol": {
@@ -38,7 +38,7 @@
         "date": "2026-11-21",
         "value": 191000
       },
-      "ms": 387,
+      "ms": 214,
       "registration": false
     },
     "fed": {
@@ -48,7 +48,7 @@
         "date": "2026-10-01",
         "value": 1.7
       },
-      "ms": 297,
+      "ms": 234,
       "registration": false
     },
     "census": {
@@ -58,27 +58,27 @@
         "date": "2026-10-01",
         "value": -120267
       },
-      "ms": 144,
+      "ms": 164,
       "registration": false
     },
     "fiscal": {
       "ok": true,
       "sample": {
         "label": "총부채",
-        "date": "2026-12-21",
-        "value": 40866811799353.39
+        "date": "2026-12-22",
+        "value": 40865066749677.99
       },
-      "ms": 299,
+      "ms": 410,
       "registration": false
     },
     "eia": {
       "ok": true,
       "sample": {
         "label": "헨리허브 가스",
-        "date": "2026-12-15",
-        "value": 3.29
+        "date": "2026-12-22",
+        "value": 2.7
       },
-      "ms": 491,
+      "ms": 371,
       "registration": false
     },
     "nber": {
@@ -88,7 +88,7 @@
         "date": "2026-12-01",
         "value": 0
       },
-      "ms": 679,
+      "ms": 302,
       "registration": false
     }
   }
