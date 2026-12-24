@@ -1,24 +1,24 @@
 {
-  "checkedAt": "2026-12-23T22:52:41.499Z",
+  "checkedAt": "2026-12-24T22:49:18.447Z",
   "results": {
     "treasury": {
       "ok": true,
       "sample": {
         "label": "10년 금리",
-        "date": "2026-12-23",
-        "value": 5.03
+        "date": "2026-12-24",
+        "value": 5.04
       },
-      "ms": 242,
+      "ms": 432,
       "registration": false
     },
     "nyfed": {
       "ok": true,
       "sample": {
         "label": "SOFR",
-        "date": "2026-12-22",
-        "value": 4.17
+        "date": "2026-12-23",
+        "value": 4.19
       },
-      "ms": 360,
+      "ms": 192,
       "registration": false
     },
     "bls": {
@@ -28,17 +28,17 @@
         "date": "2026-11-01",
         "value": 4
       },
-      "ms": 199,
+      "ms": 423,
       "registration": false
     },
     "dol": {
       "ok": true,
       "sample": {
         "label": "신규 실업수당 청구",
-        "date": "2026-11-21",
-        "value": 191000
+        "date": "2026-11-28",
+        "value": 181000
       },
-      "ms": 214,
+      "ms": 310,
       "registration": false
     },
     "fed": {
@@ -48,7 +48,7 @@
         "date": "2026-10-01",
         "value": 1.7
       },
-      "ms": 234,
+      "ms": 237,
       "registration": false
     },
     "census": {
@@ -58,17 +58,17 @@
         "date": "2026-10-01",
         "value": -120267
       },
-      "ms": 164,
+      "ms": 195,
       "registration": false
     },
     "fiscal": {
       "ok": true,
       "sample": {
         "label": "총부채",
-        "date": "2026-12-22",
-        "value": 40865066749677.99
+        "date": "2026-12-23",
+        "value": 40833934536082.87
       },
-      "ms": 410,
+      "ms": 262,
       "registration": false
     },
     "eia": {
@@ -78,7 +78,7 @@
         "date": "2026-12-22",
         "value": 2.7
       },
-      "ms": 371,
+      "ms": 208,
       "registration": false
     },
     "nber": {
@@ -88,7 +88,7 @@
         "date": "2026-12-01",
         "value": 0
       },
-      "ms": 302,
+      "ms": 439,
       "registration": false
     }
   }
