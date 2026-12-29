@@ -1,24 +1,24 @@
 {
-  "checkedAt": "2026-12-27T22:12:19.353Z",
+  "checkedAt": "2026-12-29T01:49:55.531Z",
   "results": {
     "treasury": {
       "ok": true,
       "sample": {
         "label": "10년 금리",
-        "date": "2026-12-24",
+        "date": "2026-12-28",
         "value": 5.04
       },
-      "ms": 311,
+      "ms": 500,
       "registration": false
     },
     "nyfed": {
       "ok": true,
       "sample": {
         "label": "SOFR",
-        "date": "2026-12-23",
-        "value": 4.19
+        "date": "2026-12-24",
+        "value": 4.22
       },
-      "ms": 149,
+      "ms": 213,
       "registration": false
     },
     "bls": {
@@ -28,7 +28,7 @@
         "date": "2026-11-01",
         "value": 4
       },
-      "ms": 540,
+      "ms": 289,
       "registration": false
     },
     "dol": {
@@ -38,7 +38,7 @@
         "date": "2026-11-28",
         "value": 181000
       },
-      "ms": 293,
+      "ms": 427,
       "registration": false
     },
     "fed": {
@@ -48,7 +48,7 @@
         "date": "2026-10-01",
         "value": 1.7
       },
-      "ms": 267,
+      "ms": 340,
       "registration": false
     },
     "census": {
@@ -58,17 +58,17 @@
         "date": "2026-10-01",
         "value": -120267
       },
-      "ms": 531,
+      "ms": 207,
       "registration": false
     },
     "fiscal": {
       "ok": true,
       "sample": {
         "label": "총부채",
-        "date": "2026-12-23",
-        "value": 40833934536082.87
+        "date": "2026-12-24",
+        "value": 40867328461903.86
       },
-      "ms": 320,
+      "ms": 326,
       "registration": false
     },
     "eia": {
@@ -78,7 +78,7 @@
         "date": "2026-12-22",
         "value": 2.7
       },
-      "ms": 181,
+      "ms": 350,
       "registration": false
     },
     "nber": {
@@ -88,7 +88,7 @@
         "date": "2026-12-01",
         "value": 0
       },
-      "ms": 429,
+      "ms": 576,
       "registration": false
     }
   }
