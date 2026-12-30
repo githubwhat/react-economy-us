@@ -1,24 +1,24 @@
 {
-  "checkedAt": "2026-12-30T01:54:56.435Z",
+  "checkedAt": "2026-12-30T23:43:55.484Z",
   "results": {
     "treasury": {
       "ok": true,
       "sample": {
         "label": "10년 금리",
-        "date": "2026-12-29",
-        "value": 5.07
+        "date": "2026-12-30",
+        "value": 5.06
       },
-      "ms": 287,
+      "ms": 190,
       "registration": false
     },
     "nyfed": {
       "ok": true,
       "sample": {
         "label": "SOFR",
-        "date": "2026-12-28",
-        "value": 4.22
+        "date": "2026-12-29",
+        "value": 4.21
       },
-      "ms": 575,
+      "ms": 108,
       "registration": false
     },
     "bls": {
@@ -28,7 +28,7 @@
         "date": "2026-11-01",
         "value": 4
       },
-      "ms": 519,
+      "ms": 178,
       "registration": false
     },
     "dol": {
@@ -38,7 +38,7 @@
         "date": "2026-11-28",
         "value": 181000
       },
-      "ms": 311,
+      "ms": 218,
       "registration": false
     },
     "fed": {
@@ -48,7 +48,7 @@
         "date": "2026-10-01",
         "value": 1.7
       },
-      "ms": 1347,
+      "ms": 140,
       "registration": false
     },
     "census": {
@@ -58,27 +58,27 @@
         "date": "2026-10-01",
         "value": -120267
       },
-      "ms": 173,
+      "ms": 98,
       "registration": false
     },
     "fiscal": {
       "ok": true,
       "sample": {
         "label": "총부채",
-        "date": "2026-12-28",
-        "value": 40913914962918.97
+        "date": "2026-12-29",
+        "value": 40898974607447.85
       },
-      "ms": 318,
+      "ms": 473,
       "registration": false
     },
     "eia": {
       "ok": true,
       "sample": {
         "label": "헨리허브 가스",
-        "date": "2026-12-22",
-        "value": 2.7
+        "date": "2026-12-29",
+        "value": 2.62
       },
-      "ms": 273,
+      "ms": 127,
       "registration": false
     },
     "nber": {
@@ -88,7 +88,7 @@
         "date": "2026-12-01",
         "value": 0
       },
-      "ms": 501,
+      "ms": 143,
       "registration": false
     }
   }
