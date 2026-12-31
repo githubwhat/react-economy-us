@@ -1,24 +1,24 @@
 {
-  "checkedAt": "2026-12-31T01:45:10.881Z",
+  "checkedAt": "2026-12-31T23:31:27.722Z",
   "results": {
     "treasury": {
       "ok": true,
       "sample": {
         "label": "10년 금리",
-        "date": "2026-12-30",
-        "value": 5.06
+        "date": "2026-12-31",
+        "value": 5.21
       },
-      "ms": 274,
+      "ms": 337,
       "registration": false
     },
     "nyfed": {
       "ok": true,
       "sample": {
         "label": "SOFR",
-        "date": "2026-12-29",
-        "value": 4.21
+        "date": "2026-12-30",
+        "value": 4.2
       },
-      "ms": 218,
+      "ms": 189,
       "registration": false
     },
     "bls": {
@@ -28,17 +28,17 @@
         "date": "2026-11-01",
         "value": 4
       },
-      "ms": 245,
+      "ms": 290,
       "registration": false
     },
     "dol": {
       "ok": true,
       "sample": {
         "label": "신규 실업수당 청구",
-        "date": "2026-11-28",
-        "value": 181000
+        "date": "2026-12-05",
+        "value": 195000
       },
-      "ms": 345,
+      "ms": 185,
       "registration": false
     },
     "fed": {
@@ -48,7 +48,7 @@
         "date": "2026-10-01",
         "value": 1.7
       },
-      "ms": 208,
+      "ms": 193,
       "registration": false
     },
     "census": {
@@ -58,17 +58,17 @@
         "date": "2026-10-01",
         "value": -120267
       },
-      "ms": 216,
+      "ms": 74,
       "registration": false
     },
     "fiscal": {
       "ok": true,
       "sample": {
         "label": "총부채",
-        "date": "2026-12-29",
-        "value": 40898974607447.85
+        "date": "2026-12-30",
+        "value": 40902130961921.1
       },
-      "ms": 418,
+      "ms": 317,
       "registration": false
     },
     "eia": {
@@ -78,7 +78,7 @@
         "date": "2026-12-29",
         "value": 2.62
       },
-      "ms": 437,
+      "ms": 209,
       "registration": false
     },
     "nber": {
@@ -88,7 +88,7 @@
         "date": "2026-12-01",
         "value": 0
       },
-      "ms": 322,
+      "ms": 184,
       "registration": false
     }
   }
