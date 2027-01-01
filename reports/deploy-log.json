@@ -1,5 +1,10 @@
 [
   {
+    "at": "2027-01-01T01:57:09.005Z",
+    "ok": false,
+    "error": "530 Login authentication failed"
+  },
+  {
     "at": "2026-12-31T23:32:04.794Z",
     "ok": false,
     "error": "530 Login authentication failed"
@@ -449,13 +454,5 @@
     "removed": 0,
     "bytes": 4765420,
     "ms": 119027
-  },
-  {
-    "at": "2026-11-22T01:27:12.966Z",
-    "ok": true,
-    "uploaded": 74,
-    "removed": 0,
-    "bytes": 4623550,
-    "ms": 104512
   }
 ]

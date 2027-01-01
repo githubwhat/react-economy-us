@@ -1,15 +1,10 @@
 {
-  "checkedAt": "2026-12-31T23:31:27.722Z",
+  "checkedAt": "2027-01-01T01:56:22.715Z",
   "results": {
     "treasury": {
-      "ok": true,
-      "sample": {
-        "label": "10년 금리",
-        "date": "2026-12-31",
-        "value": 5.21
-      },
-      "ms": 337,
-      "registration": false
+      "ok": false,
+      "error": "HTTP 404 https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2027",
+      "ms": 6271
     },
     "nyfed": {
       "ok": true,
@@ -18,7 +13,7 @@
         "date": "2026-12-30",
         "value": 4.2
       },
-      "ms": 189,
+      "ms": 276,
       "registration": false
     },
     "bls": {
@@ -28,18 +23,13 @@
         "date": "2026-11-01",
         "value": 4
       },
-      "ms": 290,
+      "ms": 202,
       "registration": false
     },
     "dol": {
-      "ok": true,
-      "sample": {
-        "label": "신규 실업수당 청구",
-        "date": "2026-12-05",
-        "value": 195000
-      },
-      "ms": 185,
-      "registration": false
+      "ok": false,
+      "error": "Cannot read properties of undefined (reading '0')",
+      "ms": 338
     },
     "fed": {
       "ok": true,
@@ -48,7 +38,7 @@
         "date": "2026-10-01",
         "value": 1.7
       },
-      "ms": 193,
+      "ms": 172,
       "registration": false
     },
     "census": {
@@ -58,7 +48,7 @@
         "date": "2026-10-01",
         "value": -120267
       },
-      "ms": 74,
+      "ms": 54,
       "registration": false
     },
     "fiscal": {
@@ -68,7 +58,7 @@
         "date": "2026-12-30",
         "value": 40902130961921.1
       },
-      "ms": 317,
+      "ms": 629,
       "registration": false
     },
     "eia": {
@@ -78,17 +68,17 @@
         "date": "2026-12-29",
         "value": 2.62
       },
-      "ms": 209,
+      "ms": 76,
       "registration": false
     },
     "nber": {
       "ok": true,
       "sample": {
         "label": "경기침체 0/1",
-        "date": "2026-12-01",
+        "date": "2027-01-01",
         "value": 0
       },
-      "ms": 184,
+      "ms": 242,
       "registration": false
     }
   }
