@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2027-01-01T23:32:47.392Z",
+  "checkedAt": "2027-01-02T02:01:22.563Z",
   "results": {
     "treasury": {
       "ok": false,
       "error": "HTTP 404 https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2027",
-      "ms": 6430
+      "ms": 6192
     },
     "nyfed": {
       "ok": true,
@@ -13,7 +13,7 @@
         "date": "2026-12-30",
         "value": 4.2
       },
-      "ms": 449,
+      "ms": 104,
       "registration": false
     },
     "bls": {
@@ -23,13 +23,13 @@
         "date": "2026-11-01",
         "value": 4
       },
-      "ms": 321,
+      "ms": 75,
       "registration": false
     },
     "dol": {
       "ok": false,
       "error": "Cannot read properties of undefined (reading '0')",
-      "ms": 376
+      "ms": 265
     },
     "fed": {
       "ok": true,
@@ -38,7 +38,7 @@
         "date": "2026-10-01",
         "value": 1.7
       },
-      "ms": 278,
+      "ms": 138,
       "registration": false
     },
     "census": {
@@ -48,7 +48,7 @@
         "date": "2026-10-01",
         "value": -120267
       },
-      "ms": 139,
+      "ms": 36,
       "registration": false
     },
     "fiscal": {
@@ -58,7 +58,7 @@
         "date": "2026-12-30",
         "value": 40902130961921.1
       },
-      "ms": 353,
+      "ms": 448,
       "registration": false
     },
     "eia": {
@@ -68,7 +68,7 @@
         "date": "2026-12-29",
         "value": 2.62
       },
-      "ms": 366,
+      "ms": 265,
       "registration": false
     },
     "nber": {
@@ -78,7 +78,7 @@
         "date": "2027-01-01",
         "value": 0
       },
-      "ms": 604,
+      "ms": 122,
       "registration": false
     }
   }
